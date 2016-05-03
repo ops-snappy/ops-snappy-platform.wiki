@@ -1,5 +1,9 @@
 Welcome to the ops-snappy-platform wiki!
 
+# Issues
+
+* The Alphanetworks support has not been ported yet.
+
 # Supported Platforms
 
 * Alphanetworks SNX-60A0-486F (platform-name = alphanetworks-snx-60a0-486f)
