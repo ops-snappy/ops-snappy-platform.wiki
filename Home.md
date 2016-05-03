@@ -8,29 +8,29 @@ Welcome to the ops-snappy-platform wiki!
 
 1 Create a working dir for snapcraft $SNAPWORK.
 
-1 cd $SNAPWORK
+2 cd $SNAPWORK
 
-1 git clone http://github.com/ops-snappy/ops-snappy-platform.git
+3 git clone http://github.com/ops-snappy/ops-snappy-platform.git
 
-1 Edit ops-snappy-platform/snapcraft.yaml
+4 Edit ops-snappy-platform/snapcraft.yaml
     Change the name: to openswitch-<platform name>
     Change summary: to reflect the <platform-name>.
     Change description: to reflect the <platform-name>.
     Change parts: platform: to <platform-name>
 
-1 Create a working directory for the ops-build as close to root dir as possible - /work
+5 Create a working directory for the ops-build as close to root dir as possible - /work
     This is because there is a bug in the nodejs build that will cause the build to fail if the path names are too long.
 
-1 cd /work
+6 cd /work
 
-1 git clone http://github.com/ops-snappy/ops-build
+7 git clone http://github.com/ops-snappy/ops-build
 
-1 cd /work/ops-build
+8 cd /work/ops-build
 
-1 make configure <platform-name>
+9 make configure <platform-name>
 
-1 make
+10 make
 
-1 cd $SNAPWORK
+11 cd $SNAPWORK
 
-1 snapcraft
+12 snapcraft
