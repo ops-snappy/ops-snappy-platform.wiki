@@ -31,5 +31,5 @@ Welcome to the ops-snappy-platform wiki!
 1. git checkout rel/dill
 1. make configure \<platform-name\>
 1. make
-1. cd $SNAPWORK
+1. cd $SNAPWORK/ops-snappy-platform
 1. snapcraft
