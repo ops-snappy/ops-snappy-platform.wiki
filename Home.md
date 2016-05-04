@@ -31,5 +31,7 @@ Welcome to the ops-snappy-platform wiki!
 1. git checkout rel/dill
 1. make configure \<platform-name\>
 1. make
+
+    Depending on the power of your build machine, this step can take several hours to complete.  Be patient.
 1. cd $SNAPWORK/ops-snappy-platform
 1. snapcraft
