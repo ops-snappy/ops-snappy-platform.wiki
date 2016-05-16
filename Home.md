@@ -7,7 +7,8 @@ Welcome to the ops-snappy-platform wiki!
 
 # Supported Platforms
 
-* as6712-no-asic (simulated switchd/opennsl)
+* genericx86-64 (stubbed switchd/opennsl)
+* all other platforms are work-in-progress.
 
 # Building
 
