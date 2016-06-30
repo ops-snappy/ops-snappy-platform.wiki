@@ -33,4 +33,5 @@ Welcome to the ops-snappy-platform wiki!
 
     Depending on the power of your build machine, this step can take several hours to complete.  Be patient.
 1. cd $SNAPWORK/ops-snappy-platform
+1. In snapcraft.yaml, change the _**Source **_attribute of the _**openswitch **_ part to point to /work/ops-build.
 1. snapcraft
