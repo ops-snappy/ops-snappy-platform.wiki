@@ -1,5 +1,10 @@
 Welcome to the ops-snappy-platform wiki!
 
+# Current Status
+
+* A rebasing of the rel/dill branch of OpenSwitch is in progress, so nothing is functioning properly.  We are working through the issues right now.
+* The first target for completion will be the OpenSwitch Appliance.  
+
 # Issues
 
 * The opennsl does not yet support linux 4.4.0 kernel, so ASIC interactions are not ported yet.
@@ -7,7 +12,7 @@ Welcome to the ops-snappy-platform wiki!
 
 # Supported Platforms
 
-* appliance (OpenSwitch as Oracle VirtualBox Appliance)
+* appliance - See [Appliance Overview] for more information.
 * all other platforms are work-in-progress.
 
 # Building
