@@ -12,7 +12,7 @@ Welcome to the ops-snappy-platform wiki!
 
 # Supported Platforms
 
-* appliance - See [Appliance Overview] for more information.
+* appliance - See [Appliance Overview](http://www.openswitch.net/documents/dev/use-virtual-appliance) for more information.
 * all other platforms are work-in-progress.
 
 # Building
