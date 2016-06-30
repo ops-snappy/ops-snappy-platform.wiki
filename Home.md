@@ -7,7 +7,7 @@ Welcome to the ops-snappy-platform wiki!
 
 # Supported Platforms
 
-* genericx86-64 (stubbed switchd/opennsl)
+* appliance (OpenSwitch as Oracle VirtualBox Appliance)
 * all other platforms are work-in-progress.
 
 # Building
@@ -20,7 +20,7 @@ Welcome to the ops-snappy-platform wiki!
 
     This is because there is a bug in the nodejs build that will cause the build to fail if the path names are too long.
 1. cd /work
-1. git clone http://github.com/ops-snappy/ops-build
+1. git clone http://github.com/ops-snappy/ops-build.git
 1. cd /work/ops-build
 1. git checkout rel/dill
 1. make configure \<platform-name\>
