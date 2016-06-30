@@ -2,7 +2,8 @@ Welcome to the ops-snappy-platform wiki!
 
 # Current Status
 
-* A rebasing of the rel/dill branch of OpenSwitch is in progress, so nothing is functioning properly.  We are working through the issues right now.
+* After rebasing, ops-ntpd, ops-restd, ops-mgmtintcfg daemons crash on startup due to looking for files in the wrong place.  These should be fixed shortly.
+* The Appliance switchd/ASIC simulator crashes on startup.  The problem is being investigated.
 * The first target for completion will be the OpenSwitch Appliance.  
 
 # Issues
