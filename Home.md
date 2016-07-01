@@ -2,7 +2,8 @@ Welcome to the ops-snappy-platform wiki!
 
 # Current Status
 
-* After rebasing, ops-ntpd, ops-restd, ops-mgmtintcfg daemons crash on startup due to looking for files in the wrong place.  These should be fixed shortly.
+* OpenSwitch network namespaces are not being setup and used properly.
+* After rebasing, ops-restd fails because it tries to write to a read-only filesystem.  This is being investigated.
 * The Appliance switchd/ASIC simulator crashes on startup.  The problem is being investigated.
 * The first target for completion will be the OpenSwitch Appliance.  
 
