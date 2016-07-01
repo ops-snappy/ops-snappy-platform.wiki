@@ -2,8 +2,8 @@ Welcome to the ops-snappy-platform wiki!
 
 # Current Status
 
-* OpenSwitch network namespaces are not being setup and used properly.
 * After rebasing, ops-restd fails because it tries to write to a read-only filesystem.  This is being investigated.
+* Daemons are not being started in the correct namespace.  Work on this is underway.
 * The Appliance switchd/ASIC simulator crashes on startup.  The problem is being investigated.
 * The first target for completion will be the OpenSwitch Appliance.  
 
@@ -37,3 +37,28 @@ Welcome to the ops-snappy-platform wiki!
 1. cd $SNAPWORK/ops-snappy-platform
 1. In snapcraft.yaml, change the 'Source' attribute of the 'openswitch' part to point to /work/ops-build.
 1. snapcraft
+
+# Creating A Snappy Appliance VM
+
+The OpenSwitch Appliance snap assumes that it will be installed on an [Oracle VM VirtualBox](https://www.virtualbox.org/) with the following properties.
+* In the absence of an official release of Ubuntu-Core, use the latest [Ubuntu Desktop ISO](http://releases.ubuntu.com/xenial/ubuntu-16.04-desktop-amd64.iso) as the OS.
+* Allocate at least 1GB memory and 16GB of storage.
+* Adapter 1 should have an Adapter Type of **Paraviritualized Network**
+* Enable Adapters 2 - 4
+* Add an additional four network adapters using VBoxManage
+  * VBoxManage modifyvm "\<VM name\>" --nic5 null
+  * VBoxManage modifyvm "\<VM name\>" --nic6 null
+  * VBoxManage modifyvm "\<VM name\>" --nic7 null
+  * VBoxManage modifyvm "\<VM name\>" --nic8 null
+* If your management port is NAT, pptionally use the host as your DNS resolver.
+  * VBoxManage modifyvm "\<VM name\>" --natdnshostresolver1 on
+* After installing Xenial on the VM and booting...
+  * Install the VBox Guest Additions.
+  * Install NTP on the VM
+  * Install snappy hello-world to bootstrap the snap environment.
+    * sudo snap install hello-world
+  * Use the legacy network interface naming scheme.
+    * sudo sed -i 's/GRUB_CMDLINE_LINUX.*/GRUB_CMDLINE_LINUX="net.ifnames=0 biosdevname=0"/g' /etc/default/grub
+    * sudo update-grub
+  * sudo reboot
+
