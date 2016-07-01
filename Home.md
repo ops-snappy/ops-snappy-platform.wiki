@@ -4,6 +4,7 @@ Welcome to the ops-snappy-platform wiki!
 
 * After rebasing, ops-restd fails because it tries to write to a read-only filesystem.  This is being investigated.
 * Daemons are not being started in the correct namespace.  Work on this is underway.
+* Several OpenSwitch daemons have not yet been enabled in Snappy. Work on this is underway.
 * The Appliance switchd/ASIC simulator crashes on startup.  The problem is being investigated.
 * The first target for completion will be the OpenSwitch Appliance.  
 
