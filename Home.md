@@ -50,7 +50,7 @@ The OpenSwitch Appliance snap assumes that it will be installed on an [Oracle VM
   * VBoxManage modifyvm "\<VM name\>" --nic6 null
   * VBoxManage modifyvm "\<VM name\>" --nic7 null
   * VBoxManage modifyvm "\<VM name\>" --nic8 null
-* If your management port is NAT, pptionally use the host as your DNS resolver.
+* If your management port (Adapter 1) is NAT, optionally use the host as your DNS resolver.
   * VBoxManage modifyvm "\<VM name\>" --natdnshostresolver1 on
 * After installing Xenial on the VM and booting...
   * Install the VBox Guest Additions.
