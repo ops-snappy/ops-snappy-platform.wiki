@@ -38,6 +38,20 @@ Welcome to the ops-snappy-platform wiki!
 1. In snapcraft.yaml, change the 'Source' attribute of the 'openswitch' part to point to /work/ops-build.
 1. snapcraft
 
+# Installing
+* Use snap to install your OpenSwitch Snap; it still requires devmode.
+  * sudo snap install --devmode openswitch-\<platform-name\>*.snap
+* The snap uses interfaces that are **not** automatically connected.
+  * sudo snap connect openswitch-appliance:network-control ubuntu-core:network-control
+  * sudo snap connect openswitch-appliance:network-manager ubuntu-core:network-manager
+  * sudo snap connect openswitch-appliance:network-observe ubuntu-core:network-observe
+
+# Starting
+* sudo /snap/bin/openswitch-appliance.start-openswitch
+
+# Stopping
+* sudo /snap/bin/openswitch-appliance.stop-openswitch
+
 # Creating A Snappy Appliance VM
 
 The OpenSwitch Appliance snap assumes that it will be installed on an [Oracle VM VirtualBox](https://www.virtualbox.org/) with the following properties.
