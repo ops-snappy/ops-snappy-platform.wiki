@@ -1,5 +1,15 @@
 Welcome to the ops-snappy-platform wiki!
 
+# Implementation Choices
+
+* Currently, all Snappy changes to OpenSwitch repositories other than 'ops-build' are done through patches.
+  * Snappy patch files are named <repo-name>-snappy.patch and can be found in ops-build/yocto/openswitch.
+  * The changes in the patch files will eventually be pushed upstream to OpenSwitch.
+* OpenSwitch is natively built using OpenEmbedded/BitBake/Yocto/Poky.  It is felt that trying to duplicate all the build "meta-data" in snapcraft is not sustainable.
+  * The OpenSwitch objects are built using the native OpenEmbedded/BitBake/Yocto/Poky environment.
+  * A new target 'install' has been added to the ops-build make which will pluck all OpenSwitch-specific objects from the ops-build build area and place them into the install area of the 'openswitch' part.
+  * The x_openswitch plugin must modify the interpreter field in all ELFs since its location is different in Ubuntu.
+
 # Current Status
 
 * After rebasing, ops-restd fails because it tries to write to a read-only filesystem.  This is being investigated.
