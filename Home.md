@@ -12,7 +12,8 @@ Welcome to the ops-snappy-platform wiki!
 
 # Current Status
 
-* After rebasing, ops-restd fails because it tries to write to a read-only filesystem.  This is being investigated.
+* The vtysh refuses access to all users.  We are investigating.
+* The WebUI cannot find its data.  We are investigating.
 * Daemons are not being started in the correct namespace.  Work on this is underway.
 * Several OpenSwitch daemons have not yet been enabled in Snappy. Work on this is underway.
 * The Appliance switchd/ASIC simulator crashes on startup.  The problem is being investigated.
