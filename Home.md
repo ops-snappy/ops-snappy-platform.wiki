@@ -42,8 +42,8 @@ Welcome to the ops-snappy-platform wiki!
 1. git clone http://github.com/ops-snappy/ops-build.git
 1. cd /work/ops-build
 1. git checkout rel/dill
-1. make configure \<platform-name\>
-1. make
+1. **OPTIONAL** (_REQUIRED_ if skip-native-build set to true) - make configure \<platform-name\>
+1. **OPTIONAL** (_REQUIRED_ if skip-native-build set to true) - make
 
     Depending on the power of your build machine, this step can take several hours to complete.  Be patient.
 1. cd $SNAPWORK/ops-snappy-platform
