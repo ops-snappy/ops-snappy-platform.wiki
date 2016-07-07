@@ -48,6 +48,10 @@ Welcome to the ops-snappy-platform wiki!
     Depending on the power of your build machine, this step can take several hours to complete.  Be patient.
 1. cd $SNAPWORK/ops-snappy-platform
 1. In snapcraft.yaml, change the 'Source' attribute of the 'openswitch' part to point to /work/ops-build.
+
+    **Note Well!!**  Due to a dependecy issue in ops-build, if you have any OpenSwitch repositories set up as external sources (i.e. added using 'make devenv_add'), the OpenSwitch native build will rebuild those repositories every time.  This means that the native build will go through a long rebuild every time snapcraft is run.
+
+    To avoid this rebuild every time, set the option '_**skip-native-build: true**_' in the openswitch part in your snapcraft.yaml file.  But be careful since snapcraft will no longer run the native build with this option set to 'true'.  You'll have to manually run 'make' in ops-build when it is needed.
 1. snapcraft
 
 # Installing
