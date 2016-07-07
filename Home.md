@@ -62,11 +62,16 @@ Welcome to the ops-snappy-platform wiki!
   * sudo snap connect openswitch-appliance:network-manager ubuntu-core:network-manager
   * sudo snap connect openswitch-appliance:network-observe ubuntu-core:network-observe
 
-# Starting
+# Starting OpenSwitch
 * sudo /snap/bin/openswitch-appliance.start-openswitch
+  * NOTE: OpenSwitch is started manually for development only.  Eventually, it will autostart on boot/installation.
 
-# Stopping
+# Stopping OpenSwitch
 * sudo /snap/bin/openswitch-appliance.stop-openswitch
+
+# Starting the vtysh (OpenSwitch CLI shell)
+* /snap/bin/openswitch-appliance.vtysh
+  * The user starting the vtysh must belong to the **ops_netop** or **ops_admin** group.
 
 # Creating A Snappy Appliance VM
 
