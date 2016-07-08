@@ -12,11 +12,10 @@ Welcome to the ops-snappy-platform wiki!
 
 # Current Status
 
-* The vtysh refuses access to all users.  We are investigating.
-* The WebUI cannot find its data.  We are investigating.
+* The Appliance switchd/ASIC simulator crashes on startup.  The problem is being investigated.
+* The vtysh responds with **System is not ready. Please retry after few seconds..** for every command.  This is because the switchd crashes on boot, so system is not completely up.  See above.
 * Daemons are not being started in the correct namespace.  Work on this is underway.
 * Several OpenSwitch daemons have not yet been enabled in Snappy. Work on this is underway.
-* The Appliance switchd/ASIC simulator crashes on startup.  The problem is being investigated.
 * The first target for completion will be the OpenSwitch Appliance.  
 
 # Issues
