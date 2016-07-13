@@ -79,11 +79,16 @@ The OpenSwitch Appliance snap assumes that it will be installed on an [Oracle VM
 * Allocate at least 1GB memory and 16GB of storage.
 * Adapter 1 should have an Adapter Type of **Paraviritualized Network**
 * Enable Adapters 2 - 4
+* Set Adapters 2 - 4 Adapter Attached to "Bridged Adapter" Name "PANGP Virtual Ethernet Adapter".
 * Add an additional four network adapters using VBoxManage
-  * VBoxManage modifyvm "\<VM name\>" --nic5 null
-  * VBoxManage modifyvm "\<VM name\>" --nic6 null
-  * VBoxManage modifyvm "\<VM name\>" --nic7 null
-  * VBoxManage modifyvm "\<VM name\>" --nic8 null
+  * VBoxManage modifyvm "\<VM name\>" --nic5 bridged
+  * VBoxManage modifyvm "\<VM name\>" --nic6 bridged
+  * VBoxManage modifyvm "\<VM name\>" --nic7 bridged
+  * VBoxManage modifyvm "\<VM name\>" --nic8 bridged
+  * VBoxManage modifyvm "\<VM name\>" --bridgeadapter5 "PANGP Virtual Ethernet Adapter"
+  * VBoxManage modifyvm "\<VM name\>" --bridgeadapter6 "PANGP Virtual Ethernet Adapter"
+  * VBoxManage modifyvm "\<VM name\>" --bridgeadapter7 "PANGP Virtual Ethernet Adapter"
+  * VBoxManage modifyvm "\<VM name\>" --bridgeadapter8 "PANGP Virtual Ethernet Adapter"
 * If your management port (Adapter 1) is NAT, optionally use the host as your DNS resolver.
   * VBoxManage modifyvm "\<VM name\>" --natdnshostresolver1 on
 * After installing Xenial on the VM and booting...
