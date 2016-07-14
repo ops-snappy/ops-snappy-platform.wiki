@@ -12,14 +12,17 @@ Welcome to the ops-snappy-platform wiki!
 
 # Current Status
 
-* The Appliance switchd/ASIC simulator crashes on startup.  The problem is being investigated.
-* The vtysh responds with **System is not ready. Please retry after few seconds..** for every command.  This is because the switchd crashes on boot, so system is not completely up.  See above.
-* Daemons are not being started in the correct namespace.  Work on this is underway.
+* The Appliance switchd/ASIC simulator starts up but has several configuration errors.  The problem is being investigated.
+* vtysh is now running, but many commands still have errors.  Most notably, the 'copy running-config' command hangs forever.  Work on this is underway.
+* vtysh must be started using sudo. The problem is being investigated.
 * Several OpenSwitch daemons have not yet been enabled in Snappy. Work on this is underway.
-* The first target for completion will be the OpenSwitch Appliance.  
+* The first target for completion will be the OpenSwitch Appliance.
 
 # Issues
 
+* Auto start of OpenSwitch is blocked by several Snapd environment hurdles.
+  * The lack of ordering of daemon startup.
+  * The lack of daemon startup dependency on manually connected interfaces.
 * The opennsl does not yet support linux 4.4.0 kernel, so ASIC interactions are not ported yet.
 * The Alphanetworks support has not been ported yet.
 
@@ -69,7 +72,7 @@ Welcome to the ops-snappy-platform wiki!
 * sudo /snap/bin/openswitch-appliance.stop-openswitch
 
 # Starting the vtysh (OpenSwitch CLI shell)
-* /snap/bin/openswitch-appliance.vtysh
+* sudo /snap/bin/openswitch-appliance.vtysh
   * The user starting the vtysh must belong to the **ops_netop** or **ops_admin** group.
 
 # Creating A Snappy Appliance VM
