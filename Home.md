@@ -63,6 +63,8 @@ Welcome to the ops-snappy-platform wiki!
   * sudo snap connect openswitch-appliance:network-control ubuntu-core:network-control
   * sudo snap connect openswitch-appliance:network-manager ubuntu-core:network-manager
   * sudo snap connect openswitch-appliance:network-observe ubuntu-core:network-observe
+* Check your installation (currently available on appliance platform only)
+  * snapcheck.sh
 
 # Starting OpenSwitch
 * sudo /snap/bin/openswitch-appliance.start-openswitch
@@ -96,7 +98,8 @@ The OpenSwitch Appliance snap assumes that it will be installed on an [Oracle VM
   * VBoxManage modifyvm "\<VM name\>" --natdnshostresolver1 on
 * After installing Xenial on the VM and booting...
   * Install the VBox Guest Additions.
-  * Install NTP on the VM
+  * Install required packages on the VM
+    * sudo apt install ntp libpam-radius-auth
   * Install snappy hello-world to bootstrap the snap environment.
     * sudo snap install hello-world
   * Use the legacy network interface naming scheme.
