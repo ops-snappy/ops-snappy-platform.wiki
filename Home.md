@@ -15,6 +15,7 @@ Welcome to the ops-snappy-platform wiki!
 * The Appliance switchd/ASIC simulator starts up but has several configuration errors.  The problem is being investigated.
 * vtysh is now running, but many commands still have errors.  Most notably, the 'copy running-config' command hangs forever.  Work on this is underway.
 * vtysh must be started using sudo. The problem is being investigated.
+* The management port is not moved into the correct namespace for OpenSwitch so is inaccessible.  Work on this is underway.
 * Several OpenSwitch daemons have not yet been enabled in Snappy. Work on this is underway.
 * The first target for completion will be the OpenSwitch Appliance.
 
