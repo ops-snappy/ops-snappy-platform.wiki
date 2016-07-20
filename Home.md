@@ -3,7 +3,7 @@ Welcome to the ops-snappy-platform wiki!
 # Implementation Choices
 
 * Currently, all Snappy changes to OpenSwitch repositories other than 'ops-build' are done through patches.
-  * Snappy patch files are named <repo-name>-snappy.patch and can be found in ops-build/yocto/openswitch.
+  * Snappy patch files are named \<repo-name\>-snappy.patch and can be found in ops-build/yocto/openswitch.
   * The changes in the patch files will eventually be pushed upstream to OpenSwitch.
 * OpenSwitch is natively built using OpenEmbedded/BitBake/Yocto/Poky.  It is felt that trying to duplicate all the build "meta-data" in snapcraft is not sustainable.
   * The OpenSwitch objects are built using the native OpenEmbedded/BitBake/Yocto/Poky environment.
